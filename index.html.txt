@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madhawa Dilshan | Professional Video Editor & Cinematic Creator</title>
+<style>
+/* Global Styles */
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+background-color: #0d0f12; /* Dark slate black */
+color: #e2e8f0;
+line-height: 1.6;
+}
+
+a {
+color: #38bdf8;
+text-decoration: none;
+transition: 0.3s;
+}
+
+a:hover {
+color: #0ea5e9;
+}
+
+.container {
+max-width: 1100px;
+margin: auto;
+padding: 20px;
+}
+
+/* Header / Navbar */
+header {
+border-bottom: 1px solid #1e293b;
+background-color: rgba(13, 15, 18, 0.9);
+position: sticky;
+top: 0;
+z-index: 100;
+backdrop-filter: blur(10px);
+}
+
+.nav-container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 20px;
+max-width: 1100px;
+margin: auto;
+}
+
+.logo {
+font-size: 1.4rem;
+font-weight: bold;
+letter-spacing: 1px;
+color: #fff;
+}
+
+.logo span {
+color: #38bdf8;
+}
+
+nav ul {
+display: flex;
+list-style: none;
+}
+
+nav ul li {
+margin-left: 20px;
+}
+
+nav ul li a {
+color: #94a3b8;
+font-weight: 500;
+}
+
+nav ul li a:hover {
+color: #38bdf8;
+}
+
+/* Hero Section */
+.hero {
+text-align: center;
+padding: 80px 20px;
+background: linear-gradient(to bottom, #111827, #0d0f12);
+}
+
+.hero h1 {
+font-size: 2.8rem;
+color: #fff;
+margin-bottom: 15px;
+font-weight: 800;
+}
+
+.hero h1 span {
+color: #38bdf8;
+}
+
+.hero p {
+font-size: 1.2rem;
+color: #94a3b8;
+max-width: 600px;
+margin: 0 auto 30px auto;
+}
+
+.cta-btn {
+display: inline-block;
+background-color: #38bdf8;
+color: #0f172a;
+padding: 12px 28px;
+border-radius: 6px;
+font-weight: bold;
+font-size: 1rem;
+box-shadow: 0 4px 14px rgba(56, 189, 248, 0.3);
+}
+
+.cta-btn:hover {
+background-color: #0ea5e9;
+color: #fff;
+transform: translateY(-2px);
+}
+
+/* Video Showcase Section */
+.section-title {
+font-size: 2rem;
+color: #fff;
+margin-bottom: 10px;
+text-align: center;
+position: relative;
+padding-bottom: 10px;
+}
+
+.section-title::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 50%;
+transform: translateX(-50%);
+width: 50px;
+height: 3px;
+background-color: #38bdf8;
+border-radius: 2px;
+}
+
+.section-desc {
+text-align: center;
+color: #94a3b8;
+margin-bottom: 40px;
+}
+
+.work-section {
+padding: 60px 0;
+}
+
+/* Category Filter Buttons */
+.filter-buttons {
+display: flex;
+justify-content: center;
+gap: 10px;
+margin-bottom: 30px;
+flex-wrap: wrap;
+}
+
+.filter-btn {
+background-color: #1e293b;
+color: #94a3b8;
+border: none;
+padding: 8px 18px;
+border-radius: 20px;
+cursor: pointer;
+font-weight: 500;
+transition: 0.3s;
+}
+
+.filter-btn.active, .filter-btn:hover {
+background-color: #38bdf8;
+color: #0f172a;
+}
+
+/* Grid Video Gallery */
+.video-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+gap: 25px;
+}
+
+.video-card {
+background-color: #1e293b;
+border-radius: 8px;
+overflow: hidden;
+border: 1px solid #334155;
+transition: 0.3s;
+}
+
+.video-card:hover {
+transform: translateY(-5px);
+border-color: #38bdf8;
+box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Responsive Video Embed wrapper */
+.video-wrapper {
+position: relative;
+padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+height: 0;
+overflow: hidden;
+background-color: #000;
+}
+
+.video-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+
+.video-info {
+padding: 15px;
+}
+
+.video-info h3 {
+font-size: 1.1rem;
+color: #fff;
+margin-bottom: 5px;
+}
+
+.video-info p {
+color: #94a3b8;
+font-size: 0.9rem;
+}
+
+/* Services & Skills */
+.services-section {
+background-color: #111827;
+padding: 60px 0;
+}
+
+.services-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+margin-top: 30px;
+}
+
+.service-card {
+background-color: #0d0f12;
+padding: 25px;
+border-radius: 8px;
+border-left: 4px solid #38bdf8;
+}
+
+.service-card h3 {
+color: #fff;
+margin-bottom: 10px;
+}
+
+.service-card p {
+color: #94a3b8;
+font-size: 0.95rem;
+}
+
+/* Contact Section */
+.contact-section {
+padding: 60px 0;
+text-align: center;
+}
+
+.contact-box {
+background-color: #1e293b;
+padding: 40px;
+border-radius: 12px;
+max-width: 600px;
+margin: auto;
+border: 1px solid #334155;
+}
+
+.contact-box h3 {
+font-size: 1.5rem;
+color: #fff;
+margin-bottom: 15px;
+}
+
+.whatsapp-btn {
+display: inline-flex;
+align-items: center;
+background-color: #25D366;
+color: #fff;
+padding: 12px 30px;
+border-radius: 6px;
+font-weight: bold;
+margin-top: 15px;
+box-shadow: 0 4px 10px rgba(37, 211, 102, 0.2);
+}
+
+.whatsapp-btn:hover {
+background-color: #20ba5a;
+color: #fff;
+}
+
+footer {
+text-align: center;
+padding: 30px;
+color: #64748b;
+font-size: 0.9rem;
+border-top: 1px solid #1e293b;
+}
+
+@media (max-width: 768px) {
+.hero h1 { font-size: 2rem; }
+.nav-container { flex-direction: column; gap: 10px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="nav-container">
+<div class="logo">MADI<span>VISUALS</span></div>
+<nav>
+<ul>
+<li><a href="#work">My Work</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<h1>Cinematic <span>Video Editor</span> & Post-Production Artist</h1>
+<p>Bringing stories to life with high-end color grading, modern visual effects, and seamless storytelling.</p>
+<a href="#contact" class="cta-btn">Let's Work Together</a>
+</div>
+</section>
+
+<section id="work" class="work-section">
+<div class="container">
+<h2 class="section-title">Selected Projects</h2>
+<p class="section-desc">Explore my latest work across different categories.</p>
+
+<div class="filter-buttons">
+<button class="filter-btn active" onclick="filterVideos('all')">All Projects</button>
+<button class="filter-btn" onclick="filterVideos('music')">Music Videos</button>
+<button class="filter-btn" onclick="filterVideos('commercial')">Commercials</button>
+<button class="filter-btn" onclick="filterVideos('cinematic')">Cinematic/Shorts</button>
+</div>
+
+<div class="video-grid">
+
+<div class="video-card JSONvideo" data-category="music">
+<div class="video-wrapper">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+</div>
+<div class="video-info">
+<h3>Urban Aesthetic Music Video</h3>
+<p>Role: Editing & Color Grading</p>
+</div>
+</div>
+
+<div class="video-card JSONvideo" data-category="commercial">
+<div class="video-wrapper">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+</div>
+<div class="video-info">
+<h3>Corporate Brand Promotional Video</h3>
+<p>Role: Sound Design & High-Velocity Cuts</p>
+</div>
+</div>
+
+<div class="video-card JSONvideo" data-category="cinematic">
+<div class="video-wrapper">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+</div>
+<div class="video-info">
+<h3>Cinematic Drone & Landscape Reel</h3>
+<p>Role: Complete Post-Production & VFX</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="services" class="services-section">
+<div class="container">
+<h2 class="section-title">What I Do</h2>
+<div class="services-grid">
+<div class="service-card">
+<h3>High-End Video Editing</h3>
+<p>Modern editing for music videos, commercials, and digital content with maximum visual impact.</p>
+</div>
+<div class="service-card">
+<h3>Advanced Color Grading</h3>
+<p>Creating distinct color palettes, mood, and cinematic grading tailored to your brand style.</p>
+</div>
+<div class="service-card">
+<h3>VFX & Motion Graphics</h3>
+<p>Integrating 3D elements, dynamic overlays, animations, and visual enhancements using professional pipelines.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact-section">
+<div class="container">
+<div class="contact-box">
+<h3>Have a project in mind?</h3>
+<p>Click below to instantly chat with me via WhatsApp and get a quote for your production.</p>
+<a href="https://wa.me/94771234567?text=Hi,%20I'm%20interested%20in%20your%20video%20editing%20services!" class="whatsapp-btn" target="_blank">
+Chat on WhatsApp
+</a>
+</div>
+</div>
+</section>
+
+<footer>
+<p>&copy; 2026 MadiVisuals. All Rights Reserved.</p>
+</footer>
+
+<script>
+function filterVideos(category) {
+// Update active button status
+const buttons = document.querySelectorAll('.filter-btn');
+buttons.forEach(btn => btn.classList.remove('active'));
+event.target.classList.add('active');
+
+// Filter logic
+const cards = document.querySelectorAll('.JSONvideo');
+cards.forEach(card => {
+if (category === 'all' || card.getAttribute('data-category') === category) {
+card.style.display = 'block';
+} else {
+card.style.display = 'none';
+}
+});
+}
+</script>
+</body>
+</html>
